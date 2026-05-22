@@ -1,0 +1,1 @@
+"""Stallion & Co. beer demand forecasting package."""

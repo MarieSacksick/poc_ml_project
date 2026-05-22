@@ -1,0 +1,26 @@
+[project]
+name = "stallion-forecasting"
+version = "0.1.0"
+description = "Beer demand forecasting for Stallion & Co."
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "osx-64", "win-64"]
+
+[dependencies]
+python = ">=3.11"
+scikit-learn = "*"
+skrub = "*"
+skore = "*"
+xgboost = "*"
+pandas = "*"
+pyarrow = "*"
+ruff = "*"
+pytest = "*"
+
+[pypi-dependencies]
+stallion-forecasting = { path = ".", editable = true }
+
+[tasks]
+baseline = "python experiments/01_baseline.py"
+lint = "ruff check src/ experiments/"
+format = "ruff format src/ experiments/"
+test = "pytest tests/"

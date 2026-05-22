@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "skills": {
+    "build-ml-pipeline": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/build-ml-pipeline/SKILL.md",
+      "computedHash": "9698fd3b7371d3279d83c3f4766754735fc3ff3a316f73eb04cb6d137a3fff7e"
+    },
+    "data-science-python-stack": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/data-science-python-stack/SKILL.md",
+      "computedHash": "965d223235dcf2db02ab4bba3adf6d87ceb00507345c4329f4176a883815dcf5"
+    },
+    "evaluate-ml-pipeline": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/evaluate-ml-pipeline/SKILL.md",
+      "computedHash": "f23a5175513f3fbec7e435e9a599d44b3fba541b9f621617bb000f4f050278a9"
+    },
+    "iterate-from-skore": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/iterate-from-skore/SKILL.md",
+      "computedHash": "334273270fc37619388f9d22264eaefb84f1d8b788e7db2106b7a58f3e390141"
+    },
+    "iterate-from-user": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/iterate-from-user/SKILL.md",
+      "computedHash": "6b909d3673ae1f3e35a42f511209f7e46e0f4e7d940d52a4ea7a106ba91c8412"
+    },
+    "iterate-ml-experiment": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/iterate-ml-experiment/SKILL.md",
+      "computedHash": "155039d2bd6315cec372f7616125c3efe89c67a51446620b6b1e84a3ebb79283"
+    },
+    "organize-ml-workspace": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/organize-ml-workspace/SKILL.md",
+      "computedHash": "920f057c150db61ea13f195bfa754f3de15ca6af1eee6290ef3442dca3305c9a"
+    },
+    "python-api": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/python-api/SKILL.md",
+      "computedHash": "3c44a56d254eb499becf815e86f5a1191280f6256690477f1d058cba57b2fe0b"
+    },
+    "python-code-style": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/python-code-style/SKILL.md",
+      "computedHash": "1773d92efe120b4b6e517f2f94bd5b81dedfd6352d032c804722b923119f0f26"
+    },
+    "python-env-manager": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/python-env-manager/SKILL.md",
+      "computedHash": "f13f02ff1ce262f422f97a9e2216204cc9916b9421b09b670ee7090b7dd437a8"
+    },
+    "smoke-test-ml-pipeline": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/smoke-test-ml-pipeline/SKILL.md",
+      "computedHash": "d63e902372843c023f1f6f1d185a273747959a413daf4c4337699ecad9ec2c46"
+    },
+    "test-ml-pipeline": {
+      "source": "probabl-ai/skills",
+      "sourceType": "github",
+      "skillPath": "skills/test-ml-pipeline/SKILL.md",
+      "computedHash": "701fdf1cf42266c15ef7efebe2b2e411cc17a7ee7f18c25f2511d5a33abcf90d"
+    }
+  }
+}
